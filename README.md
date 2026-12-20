@@ -1,10 +1,13 @@
 # MangaTools
 
+<img float="left" src=".github/readme-images/logo.png" alt="" width="80"/>
+
 Commandline tool to organize digital manga from volumes to chapters. 
 (Most useful for organizing local files for Tachiyomi/Mihon.)
 
-<img float="left" src=".github/readme-images/logo.png" alt="" width="80"/>
+<img src=".github/readme-images/large_window.png" alt="" height="400"/>
 
+<img float="right" src=".github/readme-images/small_window.png" alt="" height="400"/>
 
 ## Features
 
