@@ -2,12 +2,13 @@
 
 <img float="left" src=".github/readme-images/logo.png" alt="" width="80"/>
 
-Commandline tool to organize digital manga from volumes to chapters. 
+Commandline tool to reorganize digital manga from volumes to individual chapters.
 (Most useful for organizing local files for Tachiyomi/Mihon.)
 
-<img src=".github/readme-images/large_window.png" alt="" height="400"/>
-
-<img float="right" src=".github/readme-images/small_window.png" alt="" height="400"/>
+<p float="left">
+  <img src=".github/readme-images/large_window.png" height="350" />
+  <img src=".github/readme-images/small_window.png" height="350" />
+</p>
 
 ## Features
 
